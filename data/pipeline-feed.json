@@ -1,5 +1,5 @@
 {
- "version": "2026-12-21T07:45:00Z",
+ "version": "2026-12-28T07:45:00Z",
  "note": "Written by the weekly sweep. The board merges this in: new deals are added, and changes to deals you have edited show as suggestions rather than overwriting your edits.",
  "deals": [
   {
@@ -11,10 +11,10 @@
    "mrr": 3500,
    "source": "Inbound",
    "lastTouch": "2026-12-15",
-   "nextAction": "Session Tue 22 Dec 10:00: review Tom's advisory proposal and 2027 numbers; agree terms beyond December",
-   "nextDate": "2026-12-22",
+   "nextAction": "Tom declined the 22 and 29 Dec sessions (office closed); next session Tue 5 Jan 10:30 as Tom proposed: review his advisory proposal and agree terms beyond December",
+   "nextDate": "2027-01-05",
    "notes": "Strategic Revenue Partnership, £3,500/month, 6-month term signed 30 Jun 2026; current contract ends December. 15 Dec session: annual targets hit; Tom to send an advisory (non-exec, growth-linked) proposal once recurring revenue and costs are reconciled. No renewal terms agreed.",
-   "evidence": "Fathom 'ISO - R&B' 15 Dec; Calendar 'ISO - R&B' 22 Dec",
+   "evidence": "Gmail 'Proposed new time: ISO - R&B @ Tue 5 Jan 2027' 22 Dec; Calendar 'ISO - R&B' 22 and 29 Dec declined; Fathom 'ISO - R&B' 15 Dec",
    "email": "tom@isoserious.com",
    "risk": true
   },
@@ -351,11 +351,11 @@
    "stage": "discovery",
    "mrr": 3500,
    "source": "Inbound",
-   "lastTouch": "2026-10-23",
+   "lastTouch": "2026-12-22",
    "nextAction": "Follow-up call ~30 Nov on a January start is not on the calendar; book it; intro Erica (Wynn RAK); confirm London dinner",
    "nextDate": null,
    "notes": "~£15k MRR agency (3 clients on £5k/month, 4th at legal). Discussed £3,500/month retainer or retainer + performance/equity. Christian and Chris target a January start, subject to reaching 4 to 6 clients by Nov and budget.",
-   "evidence": "Fathom Christian Hodges: R&B 30min Meeting 23 Oct"
+   "evidence": "Gmail 'Merry Christmas' from Christian Hodge 22 Dec; Fathom Christian Hodges: R&B 30min Meeting 23 Oct"
   },
   {
    "id": "maiself",
@@ -1344,16 +1344,48 @@
    "company": "Nascent Group",
    "contact": "Tom Shorten",
    "line": "R&B",
-   "stage": "lead",
+   "stage": "discovery",
    "mrr": null,
    "source": "Co-Selling as a Service email (inbound reply)",
-   "lastTouch": "2026-12-20",
-   "nextDate": null,
-   "nextAction": "Offer Tom a slot in the first week of January",
-   "notes": "London-based Claude consultancy. Tom replied to the Co-Selling as a Service email on 19 Dec asking for more information and on 20 Dec chose the first week of January for a call.",
-   "evidence": "Gmail 'Re: Send me more info on Co-Selling as a Service' 20 Dec",
+   "lastTouch": "2026-12-21",
+   "nextDate": "2027-01-05",
+   "nextAction": "Intro call Tue 5 Jan 11:30 (Google Meet); Tom has not yet accepted the invite",
+   "notes": "London-based Claude consultancy. Tom replied to the Co-Selling as a Service email on 19 Dec asking for more information; on 21 Dec Simon booked a call for 5 Jan. No fee discussed.",
+   "evidence": "Calendar 'Simon <> Tom' 5 Jan (sent 21 Dec); Gmail 'Re: Send me more info on Co-Selling as a Service' 20 Dec",
    "risk": false,
    "email": "tom.shorten@nascentgroup.ai"
+  },
+  {
+   "id": "superworker",
+   "company": "Superworker",
+   "contact": "Christo Smit (with Chay Stockdale, Iridium)",
+   "line": "R&B",
+   "stage": "won",
+   "mrr": null,
+   "source": "Network (fundraising introductions)",
+   "lastTouch": "2026-12-18",
+   "nextAction": "Call with Chay Tue 6 Jan 11:00 (Superworker Raise Narrative); follow up with Steve Leighton (Jenson Ventures) on the revised deck and two-pager",
+   "nextDate": "2027-01-06",
+   "notes": "Success-only connector role on Superworker's $600k bridge note ahead of Series A: Simon signed the Connector Fee Terms on 4 Dec and introduced Christo to Steve Leighton. Simon reworked the deck and a two-pager (18 Dec); Christo sent them to Steve on 27 Dec. No monthly fee; success fee percentage not confirmed here.",
+   "evidence": "Gmail 'Re: Superworker Raise Narrative' 4 Dec (signed); 'Re: Revised deck and items required from you' 18 Dec; 'Superworker - The straight line story' 27 Dec; Calendar 'Superworker Raise Narrative' 6 Jan",
+   "risk": false,
+   "email": "christo.smit@superworker.co"
+  },
+  {
+   "id": "raspond",
+   "company": "Raspond",
+   "contact": "Wayne Speechly",
+   "line": "R&B",
+   "stage": "lead",
+   "mrr": null,
+   "source": "Inbound (funding request)",
+   "lastTouch": "2026-12-22",
+   "nextAction": "Review the Raspond overview Wayne sent 22 Dec and reply on whether a follow-up call makes sense",
+   "nextDate": null,
+   "notes": "Wayne emailed on 10 Dec saying he is looking for funding; Simon asked for more detail and on 22 Dec Wayne sent a Raspond overview (PDF) asking for thoughts and a possible discussion. No terms discussed.",
+   "evidence": "Gmail 'Re: I am looking for funding' 22 Dec",
+   "risk": false,
+   "email": "wayne@speechly.net"
   }
  ]
 }
